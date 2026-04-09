@@ -1,0 +1,10 @@
+scikit-learn>=1.0
+pandas
+joblib
+numpy
+fastapi
+uvicorn
+flask
+flask-cors
+cerebras-cloud-sdk
+requests
